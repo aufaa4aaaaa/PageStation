@@ -58,6 +58,18 @@
     <Compile Include="admin_buku.Designer.cs">
       <DependentUpon>admin_buku.cs</DependentUpon>
     </Compile>
+    <Compile Include="admin_peminjaman.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="admin_peminjaman.Designer.cs">
+      <DependentUpon>admin_peminjaman.cs</DependentUpon>
+    </Compile>
+    <Compile Include="admin_user.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="admin_user.Designer.cs">
+      <DependentUpon>admin_user.cs</DependentUpon>
+    </Compile>
     <Compile Include="anggota.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -114,8 +126,17 @@
     </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="admin.resx">
+      <DependentUpon>admin.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="admin_buku.resx">
       <DependentUpon>admin_buku.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="admin_peminjaman.resx">
+      <DependentUpon>admin_peminjaman.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="admin_user.resx">
+      <DependentUpon>admin_user.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="anggota.resx">
       <DependentUpon>anggota.cs</DependentUpon>
