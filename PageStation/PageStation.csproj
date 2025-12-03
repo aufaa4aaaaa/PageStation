@@ -46,6 +46,18 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="admin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="admin.Designer.cs">
+      <DependentUpon>admin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="admin_buku.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="admin_buku.Designer.cs">
+      <DependentUpon>admin_buku.cs</DependentUpon>
+    </Compile>
     <Compile Include="anggota.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -102,6 +114,9 @@
     </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="admin_buku.resx">
+      <DependentUpon>admin_buku.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="anggota.resx">
       <DependentUpon>anggota.cs</DependentUpon>
     </EmbeddedResource>
