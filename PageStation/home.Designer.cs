@@ -1,6 +1,6 @@
 ﻿namespace PageStation
 {
-    partial class home
+    partial class home_admin
     {
         /// <summary>
         /// Required designer variable.
@@ -28,43 +28,43 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.label1 = new System.Windows.Forms.Label();
-            this.label2 = new System.Windows.Forms.Label();
+            this.lblWelcome = new System.Windows.Forms.Label();
+            this.lblSubtitle = new System.Windows.Forms.Label();
             this.label3 = new System.Windows.Forms.Label();
             this.label4 = new System.Windows.Forms.Label();
             this.label5 = new System.Windows.Forms.Label();
             this.label6 = new System.Windows.Forms.Label();
-            this.button5 = new System.Windows.Forms.Button();
-            this.button4 = new System.Windows.Forms.Button();
-            this.button3 = new System.Windows.Forms.Button();
-            this.button2 = new System.Windows.Forms.Button();
-            this.button1 = new System.Windows.Forms.Button();
+            this.btnCancel = new System.Windows.Forms.Button();
+            this.btnPengembalian = new System.Windows.Forms.Button();
+            this.btnAnggota = new System.Windows.Forms.Button();
+            this.btnPeminjaman = new System.Windows.Forms.Button();
+            this.btnBuku = new System.Windows.Forms.Button();
             this.SuspendLayout();
             // 
-            // label1
+            // lblWelcome
             // 
-            this.label1.AutoSize = true;
-            this.label1.BackColor = System.Drawing.Color.Transparent;
-            this.label1.Font = new System.Drawing.Font("Bernard MT Condensed", 22F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.ForeColor = System.Drawing.Color.White;
-            this.label1.Location = new System.Drawing.Point(128, 36);
-            this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(525, 52);
-            this.label1.TabIndex = 0;
-            this.label1.Text = "SELAMAT DATANG, Pengguna";
-            this.label1.Click += new System.EventHandler(this.label1_Click);
+            this.lblWelcome.AutoSize = true;
+            this.lblWelcome.BackColor = System.Drawing.Color.Transparent;
+            this.lblWelcome.Font = new System.Drawing.Font("Bernard MT Condensed", 22F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblWelcome.ForeColor = System.Drawing.Color.SlateGray;
+            this.lblWelcome.Location = new System.Drawing.Point(149, 36);
+            this.lblWelcome.Name = "lblWelcome";
+            this.lblWelcome.Size = new System.Drawing.Size(457, 52);
+            this.lblWelcome.TabIndex = 0;
+            this.lblWelcome.Text = "SELAMAT DATANG, Admin";
+            this.lblWelcome.Click += new System.EventHandler(this.label1_Click);
             // 
-            // label2
+            // lblSubtitle
             // 
-            this.label2.AutoSize = true;
-            this.label2.BackColor = System.Drawing.Color.Transparent;
-            this.label2.Font = new System.Drawing.Font("Microsoft YaHei UI", 8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label2.ForeColor = System.Drawing.Color.White;
-            this.label2.Location = new System.Drawing.Point(154, 107);
-            this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(463, 22);
-            this.label2.TabIndex = 1;
-            this.label2.Text = "APLIKASI PERPUSTAKAAN SMK TELKOM PURWOKERTO";
+            this.lblSubtitle.AutoSize = true;
+            this.lblSubtitle.BackColor = System.Drawing.Color.Transparent;
+            this.lblSubtitle.Font = new System.Drawing.Font("Microsoft YaHei UI", 8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblSubtitle.ForeColor = System.Drawing.Color.White;
+            this.lblSubtitle.Location = new System.Drawing.Point(143, 105);
+            this.lblSubtitle.Name = "lblSubtitle";
+            this.lblSubtitle.Size = new System.Drawing.Size(463, 22);
+            this.lblSubtitle.TabIndex = 1;
+            this.lblSubtitle.Text = "APLIKASI PERPUSTAKAAN SMK TELKOM PURWOKERTO";
             // 
             // label3
             // 
@@ -114,71 +114,71 @@
             this.label6.TabIndex = 18;
             this.label6.Text = "Pengembalian";
             // 
-            // button5
+            // btnCancel
             // 
-            this.button5.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Center;
-            this.button5.Image = global::PageStation.Properties.Resources.cancel;
-            this.button5.Location = new System.Drawing.Point(722, 36);
-            this.button5.Name = "button5";
-            this.button5.Size = new System.Drawing.Size(44, 44);
-            this.button5.TabIndex = 19;
-            this.button5.UseVisualStyleBackColor = true;
+            this.btnCancel.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Center;
+            this.btnCancel.Image = global::PageStation.Properties.Resources.cancel;
+            this.btnCancel.Location = new System.Drawing.Point(722, 36);
+            this.btnCancel.Name = "btnCancel";
+            this.btnCancel.Size = new System.Drawing.Size(44, 44);
+            this.btnCancel.TabIndex = 19;
+            this.btnCancel.UseVisualStyleBackColor = true;
             // 
-            // button4
+            // btnPengembalian
             // 
-            this.button4.Image = global::PageStation.Properties.Resources._3;
-            this.button4.Location = new System.Drawing.Point(614, 184);
-            this.button4.Name = "button4";
-            this.button4.Size = new System.Drawing.Size(141, 138);
-            this.button4.TabIndex = 14;
-            this.button4.UseVisualStyleBackColor = true;
+            this.btnPengembalian.Image = global::PageStation.Properties.Resources._3;
+            this.btnPengembalian.Location = new System.Drawing.Point(614, 184);
+            this.btnPengembalian.Name = "btnPengembalian";
+            this.btnPengembalian.Size = new System.Drawing.Size(141, 138);
+            this.btnPengembalian.TabIndex = 14;
+            this.btnPengembalian.UseVisualStyleBackColor = true;
             // 
-            // button3
+            // btnAnggota
             // 
-            this.button3.Image = global::PageStation.Properties.Resources._4;
-            this.button3.Location = new System.Drawing.Point(427, 184);
-            this.button3.Name = "button3";
-            this.button3.Size = new System.Drawing.Size(141, 138);
-            this.button3.TabIndex = 13;
-            this.button3.UseVisualStyleBackColor = true;
+            this.btnAnggota.Image = global::PageStation.Properties.Resources._4;
+            this.btnAnggota.Location = new System.Drawing.Point(427, 184);
+            this.btnAnggota.Name = "btnAnggota";
+            this.btnAnggota.Size = new System.Drawing.Size(141, 138);
+            this.btnAnggota.TabIndex = 13;
+            this.btnAnggota.UseVisualStyleBackColor = true;
             // 
-            // button2
+            // btnPeminjaman
             // 
-            this.button2.Image = global::PageStation.Properties.Resources._2;
-            this.button2.Location = new System.Drawing.Point(237, 184);
-            this.button2.Name = "button2";
-            this.button2.Size = new System.Drawing.Size(141, 138);
-            this.button2.TabIndex = 12;
-            this.button2.UseVisualStyleBackColor = true;
+            this.btnPeminjaman.Image = global::PageStation.Properties.Resources._2;
+            this.btnPeminjaman.Location = new System.Drawing.Point(237, 184);
+            this.btnPeminjaman.Name = "btnPeminjaman";
+            this.btnPeminjaman.Size = new System.Drawing.Size(141, 138);
+            this.btnPeminjaman.TabIndex = 12;
+            this.btnPeminjaman.UseVisualStyleBackColor = true;
             // 
-            // button1
+            // btnBuku
             // 
-            this.button1.Image = global::PageStation.Properties.Resources._1;
-            this.button1.Location = new System.Drawing.Point(45, 184);
-            this.button1.Name = "button1";
-            this.button1.Size = new System.Drawing.Size(141, 138);
-            this.button1.TabIndex = 11;
-            this.button1.UseVisualStyleBackColor = true;
+            this.btnBuku.Image = global::PageStation.Properties.Resources._1;
+            this.btnBuku.Location = new System.Drawing.Point(45, 184);
+            this.btnBuku.Name = "btnBuku";
+            this.btnBuku.Size = new System.Drawing.Size(141, 138);
+            this.btnBuku.TabIndex = 11;
+            this.btnBuku.UseVisualStyleBackColor = true;
             // 
-            // home
+            // home_admin
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(128)))), ((int)(((byte)(0)))));
-            this.BackgroundImage = global::PageStation.Properties.Resources.Untitled_design__1_;
+            this.BackgroundImage = global::PageStation.Properties.Resources.a4b234ac790c3bbca0fff074f8f5bb9a6;
             this.ClientSize = new System.Drawing.Size(800, 450);
-            this.Controls.Add(this.button5);
+            this.Controls.Add(this.btnCancel);
             this.Controls.Add(this.label6);
             this.Controls.Add(this.label5);
             this.Controls.Add(this.label4);
             this.Controls.Add(this.label3);
-            this.Controls.Add(this.button4);
-            this.Controls.Add(this.button3);
-            this.Controls.Add(this.button2);
-            this.Controls.Add(this.button1);
-            this.Controls.Add(this.label2);
-            this.Controls.Add(this.label1);
-            this.Name = "home";
+            this.Controls.Add(this.btnPengembalian);
+            this.Controls.Add(this.btnAnggota);
+            this.Controls.Add(this.btnPeminjaman);
+            this.Controls.Add(this.btnBuku);
+            this.Controls.Add(this.lblSubtitle);
+            this.Controls.Add(this.lblWelcome);
+            this.Name = "home_admin";
             this.Text = "home";
             this.ResumeLayout(false);
             this.PerformLayout();
@@ -187,16 +187,16 @@
 
         #endregion
 
-        private System.Windows.Forms.Label label1;
-        private System.Windows.Forms.Label label2;
-        private System.Windows.Forms.Button button1;
-        private System.Windows.Forms.Button button2;
-        private System.Windows.Forms.Button button3;
-        private System.Windows.Forms.Button button4;
+        private System.Windows.Forms.Label lblWelcome;
+        private System.Windows.Forms.Label lblSubtitle;
+        private System.Windows.Forms.Button btnBuku;
+        private System.Windows.Forms.Button btnPeminjaman;
+        private System.Windows.Forms.Button btnAnggota;
+        private System.Windows.Forms.Button btnPengembalian;
         private System.Windows.Forms.Label label3;
         private System.Windows.Forms.Label label4;
         private System.Windows.Forms.Label label5;
         private System.Windows.Forms.Label label6;
-        private System.Windows.Forms.Button button5;
+        private System.Windows.Forms.Button btnCancel;
     }
 }

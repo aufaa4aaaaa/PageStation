@@ -20,52 +20,44 @@ namespace PageStation
 
         // --- GANTI KONEKSI KE DATABASE KAMU ---
         SqlConnection conn = new SqlConnection(
-            "Data Source=AUFAA;Initial Catalog=PageStation;Integrated Security=True;TrustServerCertificate=True");
+            "Data Source=AUFAA;Initial Catalog=PageStation;Integrated Security=True;Encrypt=True;Trust Server Certificate=True");
 
         private void btnLogin_Click(object sender, EventArgs e)
         {
-            if (txtUsername.Text == "" || txtPassword.Text == "")
+            string user = txtUsername.Text;
+            string pass = txtPassword.Text;
+
+            if (user == "" || pass == "")
             {
-                MessageBox.Show("Username dan Password tidak boleh kosong!");
+                MessageBox.Show("Username dan Password harus diisi!");
                 return;
             }
 
-            try
+            // LOGIN (contoh simple tanpa database)
+            if (user == "admin" && pass == "admin")
             {
-                conn.Open();
-                string query = "SELECT * FROM akun WHERE username=@user AND password=@pass";
-                SqlCommand cmd = new SqlCommand(query, conn);
-
-                cmd.Parameters.AddWithValue("@user", txtUsername.Text);
-                cmd.Parameters.AddWithValue("@pass", txtPassword.Text);
-
-                SqlDataReader dr = cmd.ExecuteReader();
-
-                if (dr.HasRows)
-                {
-                    MessageBox.Show("Login berhasil!");
-                }
-                else
-                {
-                    MessageBox.Show("Username atau Password salah!");
-                }
-                dr.Close();
+                home_admin home = new home_admin();
+                home.Show();
+                this.Hide();
             }
-            catch (Exception ex)
+            else
             {
-                MessageBox.Show("Error : " + ex.Message);
-            }
-            finally
-            {
-                conn.Close();
+                MessageBox.Show("Username atau password salah!");
             }
         }
 
+        // Tombol Cancel (icon X)
         private void btnCancel_Click(object sender, EventArgs e)
         {
-            txtUsername.Clear();
-            txtPassword.Clear();
-            txtUsername.Focus();
+            Application.Exit();
+        }
+
+        // Label "Create Account"
+        private void lblCreateAcc_Click(object sender, EventArgs e)
+        {
+            anggota reg = new anggota();
+            reg.Show();
+            this.Hide();
         }
     }
 }
