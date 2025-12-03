@@ -58,6 +58,12 @@
     <Compile Include="buku.Designer.cs">
       <DependentUpon>buku.cs</DependentUpon>
     </Compile>
+    <Compile Include="daftar_anggota.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="daftar_anggota.Designer.cs">
+      <DependentUpon>daftar_anggota.cs</DependentUpon>
+    </Compile>
     <Compile Include="detail.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -76,6 +82,18 @@
     <Compile Include="home.Designer.cs">
       <DependentUpon>home.cs</DependentUpon>
     </Compile>
+    <Compile Include="home_pengguna.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="home_pengguna.Designer.cs">
+      <DependentUpon>home_pengguna.cs</DependentUpon>
+    </Compile>
+    <Compile Include="peminjaman.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="peminjaman.Designer.cs">
+      <DependentUpon>peminjaman.cs</DependentUpon>
+    </Compile>
     <Compile Include="pengembalian.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -84,8 +102,14 @@
     </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="anggota.resx">
+      <DependentUpon>anggota.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="buku.resx">
       <DependentUpon>buku.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="daftar_anggota.resx">
+      <DependentUpon>daftar_anggota.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="detail.resx">
       <DependentUpon>detail.cs</DependentUpon>
@@ -95,6 +119,15 @@
     </EmbeddedResource>
     <EmbeddedResource Include="home.resx">
       <DependentUpon>home.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="home_pengguna.resx">
+      <DependentUpon>home_pengguna.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="peminjaman.resx">
+      <DependentUpon>peminjaman.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="pengembalian.resx">
+      <DependentUpon>pengembalian.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>
@@ -120,70 +153,7 @@
     <None Include="App.config" />
   </ItemGroup>
   <ItemGroup>
-    <None Include="Resources\e057f5b8fdc06d0e26469e4c3e4c4d8f.jpg" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="Resources\4beb106dd3f4d7850d72023621dac2ba.jpg" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="Resources\Untitled design.png" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="Resources\download.png" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="Resources\download %281%29.png" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="Resources\download %282%29.png" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="Resources\download %282%291.png" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="Resources\download %283%29.png" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="Resources\download %284%29.png" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="Resources\1.png" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="Resources\2.png" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="Resources\4.png" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="Resources\3.png" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="Resources\cancel.png" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="Resources\21.png" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="Resources\31.png" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="Resources\41.png" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="Resources\5.png" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="Resources\6.png" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="Resources\Untitled design %281%29.png" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="Resources\Untitled design %282%29.png" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="Resources\Untitled design %283%29.png" />
+    <Folder Include="Resources\" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

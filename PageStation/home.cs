@@ -10,9 +10,9 @@ using System.Windows.Forms;
 
 namespace PageStation
 {
-    public partial class home : Form
+    public partial class home_admin : Form
     {
-        public home()
+        public home_admin()
         {
             InitializeComponent();
         }
