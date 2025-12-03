@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Form1));
             this.lblTitle = new System.Windows.Forms.Label();
             this.txtUsername = new System.Windows.Forms.TextBox();
             this.txtPassword = new System.Windows.Forms.TextBox();
@@ -44,24 +45,27 @@
             this.lblTitle.BackColor = System.Drawing.Color.Transparent;
             this.lblTitle.Font = new System.Drawing.Font("Bernard MT Condensed", 48F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblTitle.ForeColor = System.Drawing.SystemColors.ControlLightLight;
-            this.lblTitle.Location = new System.Drawing.Point(159, 32);
+            this.lblTitle.Location = new System.Drawing.Point(106, 21);
+            this.lblTitle.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.lblTitle.Name = "lblTitle";
-            this.lblTitle.Size = new System.Drawing.Size(522, 114);
+            this.lblTitle.Size = new System.Drawing.Size(354, 76);
             this.lblTitle.TabIndex = 1;
             this.lblTitle.Text = "Page Station";
             // 
             // txtUsername
             // 
-            this.txtUsername.Location = new System.Drawing.Point(380, 194);
+            this.txtUsername.Location = new System.Drawing.Point(253, 126);
+            this.txtUsername.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.txtUsername.Name = "txtUsername";
-            this.txtUsername.Size = new System.Drawing.Size(271, 26);
+            this.txtUsername.Size = new System.Drawing.Size(182, 20);
             this.txtUsername.TabIndex = 2;
             // 
             // txtPassword
             // 
-            this.txtPassword.Location = new System.Drawing.Point(380, 267);
+            this.txtPassword.Location = new System.Drawing.Point(253, 174);
+            this.txtPassword.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.txtPassword.Name = "txtPassword";
-            this.txtPassword.Size = new System.Drawing.Size(271, 26);
+            this.txtPassword.Size = new System.Drawing.Size(182, 20);
             this.txtPassword.TabIndex = 3;
             this.txtPassword.UseSystemPasswordChar = true;
             // 
@@ -69,9 +73,10 @@
             // 
             this.lblUsername.AutoSize = true;
             this.lblUsername.Font = new System.Drawing.Font("Microsoft Sans Serif", 11F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblUsername.Location = new System.Drawing.Point(192, 192);
+            this.lblUsername.Location = new System.Drawing.Point(128, 125);
+            this.lblUsername.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.lblUsername.Name = "lblUsername";
-            this.lblUsername.Size = new System.Drawing.Size(125, 26);
+            this.lblUsername.Size = new System.Drawing.Size(85, 18);
             this.lblUsername.TabIndex = 4;
             this.lblUsername.Text = "Username :";
             // 
@@ -79,17 +84,19 @@
             // 
             this.lblPassword.AutoSize = true;
             this.lblPassword.Font = new System.Drawing.Font("Microsoft Sans Serif", 11F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblPassword.Location = new System.Drawing.Point(192, 267);
+            this.lblPassword.Location = new System.Drawing.Point(128, 174);
+            this.lblPassword.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.lblPassword.Name = "lblPassword";
-            this.lblPassword.Size = new System.Drawing.Size(120, 26);
+            this.lblPassword.Size = new System.Drawing.Size(83, 18);
             this.lblPassword.TabIndex = 5;
             this.lblPassword.Text = "Password :";
             // 
             // btnLogin
             // 
-            this.btnLogin.Location = new System.Drawing.Point(551, 356);
+            this.btnLogin.Location = new System.Drawing.Point(367, 231);
+            this.btnLogin.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.btnLogin.Name = "btnLogin";
-            this.btnLogin.Size = new System.Drawing.Size(100, 32);
+            this.btnLogin.Size = new System.Drawing.Size(67, 21);
             this.btnLogin.TabIndex = 6;
             this.btnLogin.Text = "Login";
             this.btnLogin.UseVisualStyleBackColor = true;
@@ -98,9 +105,10 @@
             // lblCreateAcc
             // 
             this.lblCreateAcc.Font = new System.Drawing.Font("Microsoft Sans Serif", 8F, System.Drawing.FontStyle.Underline, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblCreateAcc.Location = new System.Drawing.Point(197, 356);
+            this.lblCreateAcc.Location = new System.Drawing.Point(131, 231);
+            this.lblCreateAcc.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.lblCreateAcc.Name = "lblCreateAcc";
-            this.lblCreateAcc.Size = new System.Drawing.Size(342, 35);
+            this.lblCreateAcc.Size = new System.Drawing.Size(228, 23);
             this.lblCreateAcc.TabIndex = 8;
             this.lblCreateAcc.Text = "Don\'t have account? Create new account";
             this.lblCreateAcc.UseVisualStyleBackColor = true;
@@ -108,21 +116,22 @@
             // 
             // btnCancel
             // 
+            this.btnCancel.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("btnCancel.BackgroundImage")));
             this.btnCancel.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Center;
-            this.btnCancel.Image = global::PageStation.Properties.Resources.cancel;
-            this.btnCancel.Location = new System.Drawing.Point(715, 32);
+            this.btnCancel.Location = new System.Drawing.Point(477, 21);
+            this.btnCancel.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.btnCancel.Name = "btnCancel";
-            this.btnCancel.Size = new System.Drawing.Size(44, 44);
+            this.btnCancel.Size = new System.Drawing.Size(29, 29);
             this.btnCancel.TabIndex = 20;
             this.btnCancel.UseVisualStyleBackColor = true;
             this.btnCancel.Click += new System.EventHandler(this.btnCancel_Click);
             // 
             // Form1
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.BackgroundImage = global::PageStation.Properties.Resources.Untitled_design;
-            this.ClientSize = new System.Drawing.Size(800, 486);
+            this.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("$this.BackgroundImage")));
+            this.ClientSize = new System.Drawing.Size(533, 316);
             this.Controls.Add(this.btnCancel);
             this.Controls.Add(this.lblCreateAcc);
             this.Controls.Add(this.btnLogin);
@@ -131,6 +140,7 @@
             this.Controls.Add(this.txtPassword);
             this.Controls.Add(this.txtUsername);
             this.Controls.Add(this.lblTitle);
+            this.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.Name = "Form1";
             this.Text = "Form1";
             this.ResumeLayout(false);

@@ -21,5 +21,15 @@ namespace PageStation
         {
 
         }
+
+        private void home_admin_Load(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnBuku_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
